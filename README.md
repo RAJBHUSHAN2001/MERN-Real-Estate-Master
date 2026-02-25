@@ -1,15 +1,34 @@
-# Premium Real Estate Platform (MERN)
+# 🏠 Premium Real Estate Platform (MERN)
 
-A high-end, clean-coded real estate application built with the MERN stack. This project has been optimized for **Zero-Setup local development** and features a modular, documented codebase.
+A high end real estate application built with the MERN stack featuring authentication, admin dashboard, image uploads, and a modern UI optimized for zero setup local development.
+
+🔗 Live Demo: Coming soon  
+💻 Tech: MongoDB | Express | React | Node  
+
+---
 
 ## 🚀 Key Features
 
-*   **Zero-Setup Mode**: Runs with an in-memory MongoDB (`mongodb-memory-server`) automatically. No external database configuration required.
-*   **Modular Architecture**: Clean separation of concerns with consolidated routes and middleware in the `api/config` directory.
-*   **Local Image Uploads**: Properties support up to 6 high-quality images, stored locally in `api/uploads` (no Firebase/Cloudinary needed).
-*   **Premium Indian Context**: Dummy data and currency are localized for India (₹ INR) with standard formatting (`en-IN`).
-*   **Admin Dashboard**: Master control panel to manage all users and property listings throughout the platform.
-*   **Modern UI/UX**: Sleek red-themed design built with Tailwind CSS, featuring glassmorphism and smooth transitions.
+• Zero setup mode using mongodb memory server. No external DB required  
+• Modular architecture with clean separation of concerns  
+• Local image uploads supporting multiple property images  
+• Premium Indian context with INR formatting  
+• Admin dashboard to manage users and property listings  
+• Modern UI built with Tailwind CSS with glassmorphism and smooth transitions  
+• Authentication with JWT  
+• Full CRUD property management  
+
+---
+
+## ⚙️ Tech Stack
+
+Frontend: React, Vite, Tailwind CSS, Redux Toolkit  
+Backend: Node.js, Express  
+Database: MongoDB / mongodb memory server  
+Auth: JWT  
+Uploads: Local storage  
+
+---
 
 ## 📁 Project Structure
 
